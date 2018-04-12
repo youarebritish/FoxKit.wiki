@@ -44,3 +44,19 @@ Adding a node to a route is as easy as adding a route to a routeset.
 4. Assign an edge event to the node. If you've already added the edge event to the routeset, then you can drag and drop the edge event onto the Route's Edge Event field. If not, continue on to the next section.
 
 # Creating an edge event
+Because edge events can be shared amongst multiple routes in a routeset, they're owned by the routeset instead of by an individual node.
+
+1. To create an edge event, select the routeset in the Hierarchy.
+2. Right click on the RouteSet component in the Inspector.
+3. Click on Add Edge Event.
+4. Find the newly-created edge event under the Edge Events subobject and optionally rename it.
+5. Choose an event type by clicking on the Type dropdown menu.
+6. Fill out the parameters based on the event type.
+
+# Creating a node event
+Adding events to a node is almost the same as adding edge events to a routeset.
+
+1. Select the node in the Hierarchy.
+2. Right click on the Node component in the Inspector.
+3. Click Add Event.
+4. Proceed from step 4 in the "Creating an edge event" section.
