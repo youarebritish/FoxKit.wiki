@@ -14,10 +14,10 @@ Make sure that you have dictionaries assigned in the Route ID, Event Name, and M
 4. Uncollapse a route to see the nodes contained within the route. AI agents, when assigned to the route, will navigate from the first node to the second, and then return to the first node after arriving at the last node.
 5. To move the camera to a route node, double click on the node in the Hierarchy.
 
-# RouteSet Overview
+# Routeset Overview
 stuff
 
-# Creating a new RouteSet
+# Creating a new routeset
 There are a few ways to create a new RouteSet. The easiest is to press Ctrl+Shift+R. You can also create one by navigating to the menu: GameObject > FoxKit > RouteSet.
 
 When a new RouteSet is created, it will be selected in the Hierarchy. You should start by naming your RouteSet, which you can do by changing the text 'RouteSet' at the top of the Inspector tab.
