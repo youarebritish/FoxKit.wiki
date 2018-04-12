@@ -60,3 +60,17 @@ Adding events to a node is almost the same as adding edge events to a routeset.
 2. Right click on the Node component in the Inspector.
 3. Click Add Event.
 4. Proceed from step 4 in the "Creating an edge event" section.
+
+# Saving a routeset as a prefab
+Routes can be complex to make, so it's useful to be able to save your work. You can save your new route as a prefab by dragging and dropping the routeset object from the Hierarchy into a folder in the Project tab. It might be useful to create a Routes tab to contain them.
+
+If successful, the routeset's name will be written in blue in the Hierarchy.
+
+# Exporting a routeset to a .frt file
+Once you're finished with your routeset, the next step is to get it in the game!
+
+1. Verify that all nodes have edge events. If not, the Edge Event field in the Inspector will read 'None (Route Event).'
+2. Click on the routeset object in the Hierarchy.
+3. Click on the 'Export frt' button.
+
+Hopefully, there will be no errors. Once that's done, you have your own .frt file!
