@@ -1,3 +1,10 @@
+# Setup and preferences
+Importing .frt files requires some string dictionaries in order to unhash data. You can configure Route Builder's preferences by clicking FoxKit > Preferences > Route Builder.
+
+In the Route Builder preferences, you can customize how routes are displayed in FoxKit. You can also assign string dictionaries.
+
+Make sure that you have dictionaries assigned in the Route ID, Event Name, and Message fields. You can assign a dictionary by clicking on the small open circle to the right of the field, which will bring up a list of all TextAssets in the project.
+
 # Importing a .frt file
 .frt files are MGSV's binary routeset format, which can be easily imported and exported with FoxKit.
 
