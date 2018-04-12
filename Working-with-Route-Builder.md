@@ -41,3 +41,6 @@ Adding a node to a route is as easy as adding a route to a routeset.
 1. Select the route and navigate to the Route component in the Inspector.
 2. Right click the Route component and click Add Node.
 3. To move the node, double click on it in the Hierarchy and maneuver the Transform gizmo.
+4. Assign an edge event to the node. If you've already added the edge event to the routeset, then you can drag and drop the edge event onto the Route's Edge Event field. If not, continue on to the next section.
+
+# Creating an edge event
