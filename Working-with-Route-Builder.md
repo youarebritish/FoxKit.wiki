@@ -74,3 +74,14 @@ Once you're finished with your routeset, the next step is to get it in the game!
 3. Click on the 'Export frt' button.
 
 Hopefully, there will be no errors. Once that's done, you have your own .frt file!
+
+# Gotchas
+There are a few quality-of-life features still to come to Route Builder. Specifically, adding, removing, or reordering routes, nodes, and events through Unity's interface can have unexpected side effects.
+
+The "true" representation of the routes contained in a routeset can be viewed by uncollapsing the Routes field in a RouteSet component. This list can get out of sync if you delete, reorder, duplicate, or add routes without going through Route Builder's interface.
+
+You can manually update this list by removing deleted entries (which might read 'Missing') and by adding new entries.
+
+The same is true for the Nodes list within a given route, and the Events list in a given node.
+
+In future versions of Route Builder, this should be automatic and invisible to the user.
