@@ -25,3 +25,19 @@ There are many types of events, each of which takes its own parameters. Little i
 There are a few ways to create a new RouteSet. The easiest is to press Ctrl+Shift+R. You can also create one by navigating to the menu: GameObject > FoxKit > RouteSet.
 
 When a new RouteSet is created, it will be selected in the Hierarchy. You should start by naming your RouteSet, which you can do by changing the text 'RouteSet' at the top of the Inspector tab.
+
+# Creating a new route
+Once you have a routeset in the Scene, you can easily add a new route to it.
+
+1. Select the routeset and navigate to the RouteSet component in the Inspector.
+2. Right click the RouteSet component and click Add Route.
+3. (Optional) Rename the newly-created route.
+
+Once you've created a new route, it will be automatically selected.
+
+# Creating a new route node
+Adding a node to a route is as easy as adding a route to a routeset.
+
+1. Select the route and navigate to the Route component in the Inspector.
+2. Right click the Route component and click Add Node.
+3. To move the node, double click on it in the Hierarchy and maneuver the Transform gizmo.
