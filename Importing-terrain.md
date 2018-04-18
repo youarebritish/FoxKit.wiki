@@ -7,3 +7,6 @@ Once you've selected a max height value, drag and drop a .htre file into Unity. 
 Be warned that bringing many terrain tiles into a Unity scene at once can have a significant impact upon editor performance.
 
 There are still many issues to be ironed out, such as the seams between tiles, so be aware that some jankiness is to be expected.
+
+# Tips
+* Finding a specific terrain tile(s) can be difficult. To narrow it down, in Infinite Heaven, use Debug stuff menu > Show position to print the blockIndexX, blockIndexY to ih_log.txt.
