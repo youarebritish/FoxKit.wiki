@@ -10,3 +10,4 @@ There are still many issues to be ironed out, such as the seams between tiles, s
 
 # Tips
 * Finding a specific terrain tile(s) can be difficult. To narrow it down, in Infinite Heaven, use Debug stuff menu > Show position to print the blockIndexX, blockIndexY to ih_log.txt.
+* You can load the adjacent tiles into the scene by clicking the "Load neighbors" button. For this to function, the tiles must be in the Resources folder or a subfolder beneath it. Ensure that the "Folder" field has the correct path to the tiles, ending in a /. For instance, if your tiles are in "Resources/Terrain/", then the Folder field should read "Terrain/".
